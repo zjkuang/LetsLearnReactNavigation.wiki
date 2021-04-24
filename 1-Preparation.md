@@ -77,7 +77,15 @@ There are some font files in `react-native-vector-icons` package and we need to 
 
 (1) Open our app's iOS workspace (`~/github/LetsLearnReactNavigation/ios/LetsLearnReactNavigation.xcworkspace`) in Xcode.  
 (2) In your Mac's Finder, find the Fonts folder in `~/github/LetsLearnReactNavigation/node_modules/react-native-vector-icons/`.  
+
+![](https://github.com/zjkuang/LetsLearnReactNavigation/blob/master/doc/images/vector-font-location.png)  
+
 (3) Drag Fonts folder and drop it in Xcode's app project, let it be under the folder of `LetsLearnReactNavigation`. When Dropping it, uncheck `Copy items if needed` and select `Create folder references` instead of `Create groups`  
+
+![](https://github.com/zjkuang/LetsLearnReactNavigation/blob/master/doc/images/font-in-project.png)  
+
+![](https://github.com/zjkuang/LetsLearnReactNavigation/blob/master/doc/images/font-drag-n-drop-settings.png)  
+
 (4) Copy and paste this into your iOS project's `Info.plist`
 ```
   <key>UIAppFonts</key>
@@ -100,7 +108,9 @@ There are some font files in `react-native-vector-icons` package and we need to 
     <string>Zocial.ttf</string>
   </array>
 ```
-and then you can see your Info.plist have `Fonts provided by application` like this
+and then you can see your Info.plist have `Fonts provided by application` like this  
+
+![](https://github.com/zjkuang/LetsLearnReactNavigation/blob/master/doc/images/font-in-InfoPlist.png)
 
 ## Android fix
 
