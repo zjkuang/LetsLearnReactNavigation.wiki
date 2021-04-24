@@ -67,6 +67,8 @@ Now run the following commands to add an icon library to our app.
 yarn add react-native-vector-icons @types/react-native-vector-icons
 cd ios && pod install && cd ..
 ```
+> You can visit the [gallery](https://oblador.github.io/react-native-vector-icons/) to search for icons you need.
+
 Again, Congratulations! We are ready to start our journey with React Navigation!  
 
 [[Back to Home]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki)
