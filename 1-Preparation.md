@@ -1,5 +1,6 @@
 [[Back to Home]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki)
 [[Previous]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki)
+[[Next]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/2-Simple-Stack)
 
 Let's start from scratch.
 
@@ -70,3 +71,4 @@ Again, Congratulations! We are ready to start our journey with React Navigation!
 
 [[Back to Home]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki)
 [[Previous]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki)
+[[Next]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/2-Simple-Stack)
