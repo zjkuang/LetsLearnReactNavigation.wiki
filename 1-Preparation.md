@@ -69,16 +69,16 @@ cd ios && pod install && cd ..
 ```
 > You can visit the [gallery](https://oblador.github.io/react-native-vector-icons/) to search for icons you need.
 
-Later when we import icons from `@types/react-native-vector-icons` for the first time, there could be a runtime error for iOS something like `Unrecognized font family 'FontXxx'`, and for Android the icons could be invisible. Let fix them immediately after we did `yarn add` to avoid future frustrations.  
+Later when we import icons from `react-native-vector-icons` for the first time, there could be a runtime error for iOS something like `Unrecognized font family 'FontXxx'`, and for Android the icons could be invisible. Let fix them immediately after we did `yarn add` to avoid future frustrations.  
 
 ## iOS fix
 
-There are some font files in @types/react-native-vector-icons package and we need to add them to our iOS project. (Let's say I have created my app in folder `~/github/` with app name `LetsLearnReactNavigation`, so the home folder of our app is `~/github/LetsLearnReactNavigation/`)
+There are some font files in `react-native-vector-icons` package and we need to add them to our iOS project. (Let's say I have created my app in folder `~/github/` with app name `LetsLearnReactNavigation`, so the home folder of our app is `~/github/LetsLearnReactNavigation/`)
 
-(1) Open our app's iOS workspace (~/github/LetsLearnReactNavigation/ios/LetsLearnReactNavigation.xcworkspace) in Xcode.  
+(1) Open our app's iOS workspace (`~/github/LetsLearnReactNavigation/ios/LetsLearnReactNavigation.xcworkspace`) in Xcode.  
 (2) In your Mac's Finder, find the Fonts folder in `~/github/LetsLearnReactNavigation/node_modules/react-native-vector-icons/`.  
 (3) Drag Fonts folder and drop it in Xcode's app project, let it be under the folder of `LetsLearnReactNavigation`. When Dropping it, uncheck `Copy items if needed` and select `Create folder references` instead of `Create groups`  
-(4) Copy and paste this into your iOS project's Info.plist
+(4) Copy and paste this into your iOS project's `Info.plist`
 ```
   <key>UIAppFonts</key>
   <array>
