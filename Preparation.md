@@ -4,8 +4,49 @@ Let's start from scratch.
 
 ### Create an app with TypeScript template
 
+Open the Terminal of your Mac, `cd` to the folder in which you want to create your new React Native app, (e.g. I used to create all my apps in `~/github/`, then I would `cd ~/github`)  
+
+`npx react-native init <your-app-name> --template react-native-template-typescript`  
+
+After a few minutes a new React Native in TypeScript will be created. Then you can run it by  
+
+`cd <your-app-name>`  
+`yarn ios`  
+`yarn android`  
+
+> For the first time running you new React Native app on Android Emulator, it may fail with an error something like
+> ```
+> Could not determine the dependencies of task ':app:installDebug'.
+> ```
+> Try to run android project from Android Studio for the first time and then quit Android Studio and let the Emulator remain open, run `yarn android` again.
+Unless otherwise specified, all the Terminal commands in this doc are supposed to be run from the folder of <your-app-name>.
+
 ### Remove the template contents
 
+Once it runs successfully on both iOS Simulator and Android Emulator, we can remove the template contents. Now open your app folder in VisualStudio Code and then open App.tsx, replace the contents in App.tsx with
+```
+import React from 'react';
+
+const App = () => {
+  return <></>;
+};
+
+export default App;
+```
+Run it again and you shall see a white screen. Now this is our clean start point.
+
 ### Create a GitHub repository for the app
+
+In [GitHub](https://github.com) create a new repository with the same name of <your-app-name> _**with NO README, NO .gitignore**_.
+
+`cd <your-app-name>`  
+`git init`  
+`git add .`  
+`git commit -m 'initial'`  
+`git remote add origin https://github.com/<your-github-user-name>/<your-app-name>.git`  
+(or `git remote add origin git@github.com:<your-github-user-name>/<your-app-name>.git`, depending on how your git was set up.)  
+`git push -u origin master`  
+
+Now congratulations! You have your first empty React Native app in TypeScript ready to go.
 
 [[Back to Home]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki)
