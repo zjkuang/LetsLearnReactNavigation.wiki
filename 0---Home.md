@@ -6,5 +6,5 @@ Being a beginner in [React Native](https://reactnative.dev), I found that the fi
 
 ### Table of Contents
 
-[Preparation](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/Preparation)  
-[Simple Stack]()
+[Preparation](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/1-Preparation)  
+[Simple Stack](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/2-Simple-Stack)
