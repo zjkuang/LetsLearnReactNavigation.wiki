@@ -69,7 +69,7 @@ cd ios && pod install && cd ..
 ```
 > You can visit the [gallery](https://oblador.github.io/react-native-vector-icons/) to search for icons you need.
 
-Later when we import icons from `react-native-vector-icons` for the first time, there could be a runtime error for iOS something like `Unrecognized font family 'FontXxx'`, and for Android the icons could be invisible. Let [fix them right now]() to avoid future frustrations.  
+Later when we import icons from `react-native-vector-icons` for the first time, there could be a runtime error for iOS something like `Unrecognized font family 'FontXxx'`, and for Android the icons could be invisible. Let's [fix them right now](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/1.1-Fix-eact-native-vector-icons-issue) to avoid future frustrations.  
 
 Again, Congratulations! We are ready to start our journey with React Navigation!  
 
