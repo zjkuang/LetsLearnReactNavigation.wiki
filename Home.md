@@ -6,5 +6,5 @@ Being a beginner in [React Native](https://reactnative.dev), I found that the fi
 
 ### Table of Contents
 
-    Preparation  
+    [Preparation](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/Preparation)
     Simple Stack
