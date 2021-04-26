@@ -1,3 +1,5 @@
+[[Next]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/1-Preparation)
+
 Welcome to the LetsLearnReactNavigation wiki!
 
 ### Preface
@@ -8,3 +10,5 @@ Being a beginner in [React Native](https://reactnative.dev), I found that the fi
 
 [Preparation](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/1-Preparation)  
 [Simple Stack](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/2-Simple-Stack)
+
+[[Next]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/1-Preparation)
