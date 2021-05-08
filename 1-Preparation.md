@@ -1,4 +1,4 @@
-[[Home]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/0---Home)
+[[Home]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki)
 [[Previous]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki)
 [[Next]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/2-Simple-Stack)
 
@@ -73,6 +73,6 @@ Later when we import icons from `react-native-vector-icons` for the first time, 
 
 Again, Congratulations! We are ready to start our journey with React Navigation!  
 
-[[Home]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/0---Home)
+[[Home]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki)
 [[Previous]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki)
 [[Next]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/2-Simple-Stack)
