@@ -1,6 +1,6 @@
 [[Home]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki)
 [[Previous]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/2.5-Simple-Stack:-Nested-stack)
-[[Next]]()  
+[[Next]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/4-Modal-And-Overlay)  
 
 In most cases simple stack is not enough for real world apps. Now let's tag and archive the branch `simple-stack` and start a new branch `bottom-tab`. We are going to make a bottom tab like this:  
 
@@ -47,4 +47,4 @@ We can see that to push in `HeDetails` we use `stackNavigation` and to navigate 
 
 [[Home]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki)
 [[Previous]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/2.5-Simple-Stack:-Nested-stack)
-[[Next]]()
+[[Next]](https://github.com/zjkuang/LetsLearnReactNavigation/wiki/4-Modal-And-Overlay)
