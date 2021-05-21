@@ -55,7 +55,7 @@ Congratulations! You have your first empty React Native app in TypeScript ready 
 
 Now run the following commands to add some most frequently used React Navigation packages such as stack, bottom-tab, top-tab and their corresponding dependencies.
 ```
-yarn add @react-navigation/native react-native-reanimated react-native-gesture-handler react-native-screens react-native-safe-area-context @react-native-community/masked-view @react-navigation/stack @react-navigation/bottom-tabs @react-navigation/material-top-tabs react-native-tab-view react-native-pager-view
+yarn add @react-navigation/native react-native-reanimated react-native-gesture-handler react-native-screens react-native-safe-area-context @react-native-community/masked-view @react-navigation/stack @react-navigation/bottom-tabs @react-navigation/material-top-tabs react-native-tab-view react-native-pager-view @react-navigation/drawer
 cd ios && pod install && cd ..
 ```
 > Each time we `yarn add <some-package>`, don't forget `cd ios && pod install && cd ..`, which installs corresponding pods for the iOS app.
