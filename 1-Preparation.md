@@ -8,11 +8,11 @@ Let's start from scratch.
 
 Open the Terminal of your Mac, `cd` to the folder in which you want to create your new React Native app, (e.g. I used to create all my apps in `~/github/`, then I would `cd ~/github`)  
 ```
-npx react-native init <your-app-name> --template react-native-template-typescript
+npx --ignore-existing react-native init <AppName> --template react-native-template-typescript
 ```
 After a few minutes a new React Native in TypeScript will be created. Then you can run it by  
 ```
-cd <your-app-name>
+cd <AppName>
 yarn ios
 yarn android
 ```
@@ -39,14 +39,14 @@ Run it again and you shall see a white screen. Now this is our clean start point
 
 # Create a GitHub repository for the app
 
-In [GitHub](https://github.com) create a new repository with the same name of <your-app-name> _**with NO README, NO .gitignore**_.
+In [GitHub](https://github.com) create a new repository with the same name of <AppName> _**with NO README, NO .gitignore**_.
 ```
 cd <your-app-name>
 git init
 git add .
 git commit -m 'initial'
-git remote add origin https://github.com/<your-github-user-name>/<your-app-name>.git
-(or `git remote add origin git@github.com:<your-github-user-name>/<your-app-name>.git`, depending on how your git was set up.)  
+git remote add origin https://github.com/<your-github-user-name>/<AppName>.git
+(or `git remote add origin git@github.com:<your-github-user-name>/<AppName>.git`, depending on how your git was set up.)  
 git push -u origin master
 ```
 Congratulations! You have your first empty React Native app in TypeScript ready to go.
